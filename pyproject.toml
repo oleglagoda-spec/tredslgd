@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "threads-control-center"
+version = "0.1.0"
+description = "Control center scaffold for multi-account social automation backend"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27.0",
+  "Pillow>=10.3.0",
+  "PyYAML>=6.0.1",
+  "playwright>=1.53.0",
+  "customtkinter>=5.2.2"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pyinstaller>=6.10.0"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,27 @@
+app:
+  headless: false
+  max_concurrent_accounts: 4
+  interactive_login_seconds: 120
+  llm_provider: openrouter
+  llm_api_url: https://openrouter.ai/api/v1/chat/completions
+  llm_model: openrouter/free
+  threads_url: https://www.threads.net/
+  oauth_continue_selector: text=Continue with External Provider
+  oauth_login_success_selector: ''
+  oauth_popup_timeout_ms: 15000
+  oauth_settle_timeout_ms: 15000
+
+accounts:
+- id: acc_01
+  user_agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+  viewport_width: 1366
+  viewport_height: 768
+  locale: en-US
+  timezone: UTC
+  proxy_name: null
+
+proxies:
+  proxy_01:
+    server: http://127.0.0.1:8080
+    username: ''
+    password: ''
